@@ -1,5 +1,4 @@
-{
-"SELECT * FROM employees\r\nWHERE department = 'Sales' AND DATE_PART('year', hire_date) = 2005\r\nORDER BY last_name": [
+[
 	{
 		"id" : 3,
 		"first_name" : "Jim",
@@ -35,4 +34,4 @@
 		"hire_date" : "2005-10-01",
 		"department" : "Sales"
 	}
-]}
+]
